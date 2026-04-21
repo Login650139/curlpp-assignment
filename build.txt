@@ -1,0 +1,1226 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- curlpp version=[0.8.1]
+-- curlpp version num=[000801]
+-- Looking for CURL
+-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "8.5.0")  
+-- Found CURL version: 8.5.0
+-- Using CURL include dir(s): /usr/include/x86_64-linux-gnu
+-- Using CURL lib(s): /usr/lib/x86_64-linux-gnu/libcurl.so
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/vboxuser/curlpp_task/curlpp-source/build
+[  4%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/Easy.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:31,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Easy.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Easy.cpp:26:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+[  8%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/Exception.cpp.o
+[ 12%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/Form.cpp.o
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘void curlpp::HttpPost::clear()’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:76:20: warning: ‘void curl_formfree(curl_httppost*)’ is deprecated: since 7.56.0. Use curl_mime_free() [-Wdeprecated-declarations]
+   76 |     ::curl_formfree(mFirst);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Form.hpp:30,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:24:
+/usr/include/x86_64-linux-gnu/curl/curl.h:2612:1: note: declared here
+ 2612 | curl_formfree(struct curl_httppost *form);
+      | ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘virtual void curlpp::FormParts::File::add(curl_httppost**, curl_httppost**)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:150:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  150 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:152:18: warning: ‘CURLFORM_FILE’ is deprecated: since 7.56.0. Use curl_mime_filedata() [-Wdeprecated-declarations]
+  152 |                  CURLFORM_FILE,
+      |                  ^~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2510:3: note: declared here
+ 2510 |   CURLFORM_FILE            CURL_DEPRECATED(7.56.0, "Use curl_mime_filedata()"),
+      |   ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:148:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  148 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  149 |                  last,
+      |                  ~~~~~
+  150 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  151 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  152 |                  CURLFORM_FILE,
+      |                  ~~~~~~~~~~~~~~
+  153 |                  mFilename.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~
+  154 |                  CURLFORM_END );
+      |                  ~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:159:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  159 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:161:18: warning: ‘CURLFORM_FILE’ is deprecated: since 7.56.0. Use curl_mime_filedata() [-Wdeprecated-declarations]
+  161 |                  CURLFORM_FILE,
+      |                  ^~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2510:3: note: declared here
+ 2510 |   CURLFORM_FILE            CURL_DEPRECATED(7.56.0, "Use curl_mime_filedata()"),
+      |   ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:163:18: warning: ‘CURLFORM_CONTENTTYPE’ is deprecated: since 7.56.0. Use curl_mime_type() [-Wdeprecated-declarations]
+  163 |                  CURLFORM_CONTENTTYPE,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2516:3: note: declared here
+ 2516 |   CURLFORM_CONTENTTYPE     CURL_DEPRECATED(7.56.0, "Use curl_mime_type()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:157:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  157 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  158 |                  last,
+      |                  ~~~~~
+  159 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  160 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  161 |                  CURLFORM_FILE,
+      |                  ~~~~~~~~~~~~~~
+  162 |                  mFilename.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~
+  163 |                  CURLFORM_CONTENTTYPE,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  164 |                  mContentType.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  165 |                  CURLFORM_END);
+      |                  ~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘virtual void curlpp::FormParts::Content::add(curl_httppost**, curl_httppost**)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:215:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  215 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:217:18: warning: ‘CURLFORM_PTRCONTENTS’ is deprecated: since 7.56.0. Use curl_mime_data() [-Wdeprecated-declarations]
+  217 |                  CURLFORM_PTRCONTENTS,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2505:3: note: declared here
+ 2505 |   CURLFORM_PTRCONTENTS     CURL_DEPRECATED(7.56.0, "Use curl_mime_data()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:213:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  213 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  214 |                  last,
+      |                  ~~~~~
+  215 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  216 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  217 |                  CURLFORM_PTRCONTENTS,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  218 |                  mContent.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~
+  219 |                  CURLFORM_END);
+      |                  ~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:224:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  224 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:226:18: warning: ‘CURLFORM_PTRCONTENTS’ is deprecated: since 7.56.0. Use curl_mime_data() [-Wdeprecated-declarations]
+  226 |                  CURLFORM_PTRCONTENTS,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2505:3: note: declared here
+ 2505 |   CURLFORM_PTRCONTENTS     CURL_DEPRECATED(7.56.0, "Use curl_mime_data()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:228:18: warning: ‘CURLFORM_CONTENTTYPE’ is deprecated: since 7.56.0. Use curl_mime_type() [-Wdeprecated-declarations]
+  228 |                  CURLFORM_CONTENTTYPE,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2516:3: note: declared here
+ 2516 |   CURLFORM_CONTENTTYPE     CURL_DEPRECATED(7.56.0, "Use curl_mime_type()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:222:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  222 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  223 |                  last,
+      |                  ~~~~~
+  224 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  225 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  226 |                  CURLFORM_PTRCONTENTS,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  227 |                  mContent.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~
+  228 |                  CURLFORM_CONTENTTYPE,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  229 |                  mContentType.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  230 |                  CURLFORM_END );
+      |                  ~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+[ 16%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/Multi.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:31,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Multi.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+[ 20%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/OptionBase.cpp.o
+[ 25%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/Options.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Options.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/SList.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionContainerType.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionContainer.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+[ 29%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/cURLpp.cpp.o
+[ 33%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/internal/CurlHandle.cpp.o
+[ 37%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/internal/OptionList.cpp.o
+[ 41%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/internal/OptionSetter.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:24:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: In static member function ‘static void curlpp::internal::OptionSetter<std::__cxx11::list<utilspp::clone_ptr<curlpp::FormPart> >, CURLOPT_HTTPPOST>::setOpt(curlpp::internal::CurlHandle*, ParamType)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:122:24: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  122 |         handle->option(CURLOPT_HTTPPOST, value.cHttpPost());
+      |                        ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: At global scope:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: In static member function ‘static void curlpp::internal::OptionSetter<std::function<int(double, double, double, double)>, CURLOPT_PROGRESSFUNCTION>::setOpt(curlpp::internal::CurlHandle*, ParamType)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:208:24: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  208 |         handle->option(CURLOPT_PROGRESSFUNCTION, Callbacks::ProgressCallback);
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+[ 45%] Building CXX object CMakeFiles/curlpp.dir/src/curlpp/internal/SList.cpp.o
+[ 50%] Linking CXX shared library libcurlpp.so
+[ 50%] Built target curlpp
+[ 54%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/Easy.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:31,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Easy.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Easy.cpp:26:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+[ 58%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/Exception.cpp.o
+[ 62%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/Form.cpp.o
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘void curlpp::HttpPost::clear()’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:76:20: warning: ‘void curl_formfree(curl_httppost*)’ is deprecated: since 7.56.0. Use curl_mime_free() [-Wdeprecated-declarations]
+   76 |     ::curl_formfree(mFirst);
+      |     ~~~~~~~~~~~~~~~^~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Form.hpp:30,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:24:
+/usr/include/x86_64-linux-gnu/curl/curl.h:2612:1: note: declared here
+ 2612 | curl_formfree(struct curl_httppost *form);
+      | ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘virtual void curlpp::FormParts::File::add(curl_httppost**, curl_httppost**)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:150:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  150 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:152:18: warning: ‘CURLFORM_FILE’ is deprecated: since 7.56.0. Use curl_mime_filedata() [-Wdeprecated-declarations]
+  152 |                  CURLFORM_FILE,
+      |                  ^~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2510:3: note: declared here
+ 2510 |   CURLFORM_FILE            CURL_DEPRECATED(7.56.0, "Use curl_mime_filedata()"),
+      |   ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:148:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  148 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  149 |                  last,
+      |                  ~~~~~
+  150 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  151 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  152 |                  CURLFORM_FILE,
+      |                  ~~~~~~~~~~~~~~
+  153 |                  mFilename.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~
+  154 |                  CURLFORM_END );
+      |                  ~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:159:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  159 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:161:18: warning: ‘CURLFORM_FILE’ is deprecated: since 7.56.0. Use curl_mime_filedata() [-Wdeprecated-declarations]
+  161 |                  CURLFORM_FILE,
+      |                  ^~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2510:3: note: declared here
+ 2510 |   CURLFORM_FILE            CURL_DEPRECATED(7.56.0, "Use curl_mime_filedata()"),
+      |   ^~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:163:18: warning: ‘CURLFORM_CONTENTTYPE’ is deprecated: since 7.56.0. Use curl_mime_type() [-Wdeprecated-declarations]
+  163 |                  CURLFORM_CONTENTTYPE,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2516:3: note: declared here
+ 2516 |   CURLFORM_CONTENTTYPE     CURL_DEPRECATED(7.56.0, "Use curl_mime_type()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:157:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  157 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  158 |                  last,
+      |                  ~~~~~
+  159 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  160 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  161 |                  CURLFORM_FILE,
+      |                  ~~~~~~~~~~~~~~
+  162 |                  mFilename.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~
+  163 |                  CURLFORM_CONTENTTYPE,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  164 |                  mContentType.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  165 |                  CURLFORM_END);
+      |                  ~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp: In member function ‘virtual void curlpp::FormParts::Content::add(curl_httppost**, curl_httppost**)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:215:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  215 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:217:18: warning: ‘CURLFORM_PTRCONTENTS’ is deprecated: since 7.56.0. Use curl_mime_data() [-Wdeprecated-declarations]
+  217 |                  CURLFORM_PTRCONTENTS,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2505:3: note: declared here
+ 2505 |   CURLFORM_PTRCONTENTS     CURL_DEPRECATED(7.56.0, "Use curl_mime_data()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:213:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  213 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  214 |                  last,
+      |                  ~~~~~
+  215 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  216 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  217 |                  CURLFORM_PTRCONTENTS,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  218 |                  mContent.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~
+  219 |                  CURLFORM_END);
+      |                  ~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:224:18: warning: ‘CURLFORM_PTRNAME’ is deprecated: since 7.56.0. Use curl_mime_name() [-Wdeprecated-declarations]
+  224 |                  CURLFORM_PTRNAME,
+      |                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2502:3: note: declared here
+ 2502 |   CURLFORM_PTRNAME         CURL_DEPRECATED(7.56.0, "Use curl_mime_name()"),
+      |   ^~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:226:18: warning: ‘CURLFORM_PTRCONTENTS’ is deprecated: since 7.56.0. Use curl_mime_data() [-Wdeprecated-declarations]
+  226 |                  CURLFORM_PTRCONTENTS,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2505:3: note: declared here
+ 2505 |   CURLFORM_PTRCONTENTS     CURL_DEPRECATED(7.56.0, "Use curl_mime_data()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:228:18: warning: ‘CURLFORM_CONTENTTYPE’ is deprecated: since 7.56.0. Use curl_mime_type() [-Wdeprecated-declarations]
+  228 |                  CURLFORM_CONTENTTYPE,
+      |                  ^~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2516:3: note: declared here
+ 2516 |   CURLFORM_CONTENTTYPE     CURL_DEPRECATED(7.56.0, "Use curl_mime_type()"),
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Form.cpp:222:17: warning: ‘CURLFORMcode curl_formadd(curl_httppost**, curl_httppost**, ...)’ is deprecated: since 7.56.0. Use curl_mime_init() [-Wdeprecated-declarations]
+  222 |     curl_formadd(first,
+      |     ~~~~~~~~~~~~^~~~~~~
+  223 |                  last,
+      |                  ~~~~~
+  224 |                  CURLFORM_PTRNAME,
+      |                  ~~~~~~~~~~~~~~~~~
+  225 |                  mName.c_str(),
+      |                  ~~~~~~~~~~~~~~
+  226 |                  CURLFORM_PTRCONTENTS,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  227 |                  mContent.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~
+  228 |                  CURLFORM_CONTENTTYPE,
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  229 |                  mContentType.c_str(),
+      |                  ~~~~~~~~~~~~~~~~~~~~~
+  230 |                  CURLFORM_END );
+      |                  ~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:2576:1: note: declared here
+ 2576 | curl_formadd(struct curl_httppost **httppost,
+      | ^~~~~~~~~~~~
+[ 66%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/Multi.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:31,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Multi.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Easy.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+[ 70%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/OptionBase.cpp.o
+[ 75%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/Options.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.inl:27,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:251,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/Options.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/SList.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionContainerType.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionContainer.hpp:28,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Option.hpp:28:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:152:77: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  152 |         typedef curlpp::OptionTrait<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                                             ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:188:43: warning: ‘CURLOPT_DNS_USE_GLOBAL_CACHE’ is deprecated: since 7.11.1. Use CURLOPT_SHARE [-Wdeprecated-declarations]
+  188 |         typedef curlpp::OptionTrait<bool, CURLOPT_DNS_USE_GLOBAL_CACHE> DnsUseGlobalCache;
+      |                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1419:3: note: declared here
+ 1419 |   CURLOPTDEPRECATED(CURLOPT_DNS_USE_GLOBAL_CACHE, CURLOPTTYPE_LONG, 91,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:215:43: warning: ‘CURLOPT_PUT’ is deprecated: since 7.12.1. Use CURLOPT_UPLOAD [-Wdeprecated-declarations]
+  215 |         typedef curlpp::OptionTrait<bool, CURLOPT_PUT> Put;
+      |                                           ^~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1281:3: note: declared here
+ 1281 |   CURLOPTDEPRECATED(CURLOPT_PUT, CURLOPTTYPE_LONG, 54,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:221:52: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  221 |         typedef curlpp::OptionTrait<curlpp::Forms, CURLOPT_HTTPPOST> HttpPost;
+      |                                                    ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:328:50: warning: ‘CURLOPT_RANDOM_FILE’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  328 |         typedef curlpp::OptionTrait<std::string, CURLOPT_RANDOM_FILE> RandomFile;
+      |                                                  ^~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1359:3: note: declared here
+ 1359 |   CURLOPTDEPRECATED(CURLOPT_RANDOM_FILE, CURLOPTTYPE_STRINGPOINT, 76,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/Options.hpp:329:50: warning: ‘CURLOPT_EGDSOCKET’ is deprecated: since 7.84.0. Serves no purpose anymore [-Wdeprecated-declarations]
+  329 |         typedef curlpp::OptionTrait<std::string, CURLOPT_EGDSOCKET> EgdSocket;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1363:3: note: declared here
+ 1363 |   CURLOPTDEPRECATED(CURLOPT_EGDSOCKET, CURLOPTTYPE_STRINGPOINT, 77,
+      |   ^~~~~~~~~~~~~~~~~
+[ 79%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/cURLpp.cpp.o
+[ 83%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/internal/CurlHandle.cpp.o
+[ 87%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/internal/OptionList.cpp.o
+[ 91%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/internal/OptionSetter.cpp.o
+In file included from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:25:
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+In file included from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/../Exception.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/CurlHandle.hpp:29,
+                 from /home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:24:
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:104:43: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  104 |         class OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                           ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/include/curlpp/internal/OptionSetter.hpp:309:129: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  309 |                                                                                                                                 CURLOPT_PROGRESSFUNCTION>
+      |                                                                                                                                 ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:119:34: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  119 | void OptionSetter<curlpp::Forms, CURLOPT_HTTPPOST>
+      |                                  ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: In static member function ‘static void curlpp::internal::OptionSetter<std::__cxx11::list<utilspp::clone_ptr<curlpp::FormPart> >, CURLOPT_HTTPPOST>::setOpt(curlpp::internal::CurlHandle*, ParamType)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:122:24: warning: ‘CURLOPT_HTTPPOST’ is deprecated: since 7.56.0. Use CURLOPT_MIMEPOST [-Wdeprecated-declarations]
+  122 |         handle->option(CURLOPT_HTTPPOST, value.cHttpPost());
+      |                        ^~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1190:3: note: declared here
+ 1190 |   CURLOPTDEPRECATED(CURLOPT_HTTPPOST, CURLOPTTYPE_OBJECTPOINT, 24,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: At global scope:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:204:59: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  204 | void OptionSetter<curlpp::types::ProgressFunctionFunctor, CURLOPT_PROGRESSFUNCTION>
+      |                                                           ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp: In static member function ‘static void curlpp::internal::OptionSetter<std::function<int(double, double, double, double)>, CURLOPT_PROGRESSFUNCTION>::setOpt(curlpp::internal::CurlHandle*, ParamType)’:
+/home/vboxuser/curlpp_task/curlpp-source/src/curlpp/internal/OptionSetter.cpp:208:24: warning: ‘CURLOPT_PROGRESSFUNCTION’ is deprecated: since 7.32.0. Use CURLOPT_XFERINFOFUNCTION [-Wdeprecated-declarations]
+  208 |         handle->option(CURLOPT_PROGRESSFUNCTION, Callbacks::ProgressCallback);
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/x86_64-linux-gnu/curl/curl.h:1290:3: note: declared here
+ 1290 |   CURLOPTDEPRECATED(CURLOPT_PROGRESSFUNCTION, CURLOPTTYPE_FUNCTIONPOINT, 56,
+      |   ^~~~~~~~~~~~~~~~~
+[ 95%] Building CXX object CMakeFiles/curlpp_static.dir/src/curlpp/internal/SList.cpp.o
+[100%] Linking CXX static library libcurlpp.a
+[100%] Built target curlpp_static
